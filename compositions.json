@@ -1,0 +1,13 @@
+[
+  {
+    "id": "standing_full",
+    "name": "全身・立ち",
+    "isPremium": false,
+    "overlayImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/overlays/standing_full.png",
+    "thumbnailImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/thumbnails/standing_full.jpg",
+    "sensorGuide": {
+      "idealPitchDeg": -10,
+      "toleranceDeg": 5
+    }
+  }
+]
