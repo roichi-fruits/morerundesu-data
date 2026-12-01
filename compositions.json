@@ -6,7 +6,7 @@
     "overlayImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/overlays/test.png",
     "thumbnailImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/overlays/test.png",
     "sensorGuide": {
-      "idealPitchDeg": -10,
+      "idealPitchDeg": -31,
       "toleranceDeg": 5
     }
   },
@@ -17,7 +17,7 @@
     "overlayImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/overlays/test-2p.png",
     "thumbnailImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/overlays/test-2p.png",
     "sensorGuide": {
-      "idealPitchDeg": -10,
+      "idealPitchDeg": -31,
       "toleranceDeg": 5
     }
   }
