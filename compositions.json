@@ -9,5 +9,16 @@
       "idealPitchDeg": -10,
       "toleranceDeg": 5
     }
+  },
+  {
+    "id": "standing_full_2",
+    "name": "全身・立ち2",
+    "isPremium": false,
+    "overlayImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/overlays/test-2p.png",
+    "thumbnailImageUrl": "https://cdn.jsdelivr.net/gh/roichi-fruits/morerundesu-data@main/overlays/test-2p.png",
+    "sensorGuide": {
+      "idealPitchDeg": -10,
+      "toleranceDeg": 5
+    }
   }
 ]
